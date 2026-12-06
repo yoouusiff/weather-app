@@ -1,4 +1,4 @@
-const apiKey = "70d1eadb0e862aef3171391360fd1ef3";
+const apiKey = "0e9ec49aea75ea948e3a2798d2a3c9e6";
 const city = "Sydney";
 
 const baseUrl = "https://api.openweathermap.org";

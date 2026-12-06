@@ -1,7 +1,7 @@
 const apiKey = "70d1eadb0e862aef3171391360fd1ef3";
 const city = "Sydney";
 
-const baseUrl = "https://openweathermap.org";
+const baseUrl = "https://api.openweathermap.org";
 const endpoint = "/data/2.5/weather";
 const url = `${baseUrl}${endpoint}?q=${city}&appid=${apiKey}&units=metric`;
 

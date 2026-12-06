@@ -26,6 +26,25 @@ const weatherConditions = {
     95: "Thunderstorm"
 };
 
+const weatherIcons = {
+    0: "☀️",
+    1: "🌤️",
+    2: "⛅",
+    3: "☁️",
+    45: "🌫️",
+    48: "🌫️",
+    51: "🌦️",
+    53: "🌦️",
+    55: "🌧️",
+    61: "🌧️",
+    63: "🌧️",
+    65: "🌧️",
+    80: "🌦️",
+    81: "🌧️",
+    82: "🌧️",
+    95: "⛈️"
+};
+
 fetch(url)
     .then(async response => {
         if (!response.ok) {
@@ -38,8 +57,14 @@ fetch(url)
     .then(data => {
         const temp = Math.round(data.current.temperature_2m);
         const condition = weatherConditions[data.current.weather_code] || "Unknown";
+        document.getElementById("weather-icon").innerText =
+            weatherIcons[data.current.weather_code] || "🌡️";
 
-        document.getElementById("temp-display").innerText = `${city}: ${temp}°C (${condition})`;
+        document.getElementById("city-display").innerText = `${city}, Australia`;
+
+        document.getElementById("temp-display").innerText = `${temp}°C`;
+
+        document.getElementById("condition-display").innerText = condition;
     })
     .catch(error => {
         console.error("Error fetching weather:", error);

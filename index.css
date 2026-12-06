@@ -1,22 +1,40 @@
 html {
-    background-color: lightblue;
-    font-family:'Courier New', Courier, monospace;
+    background: linear-gradient(135deg, #101c33, #294b73);
+    font-family: Arial, Helvetica, sans-serif;
+    color: #f1f5f9;
+    min-height: 100vh;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    background-color: #203451;
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    width: 400px;
+    max-width: 80%;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-size: 28px;
+    font-weight: 500;
+    margin-bottom: 20px;
 }
 
 h2 {
-    background-color: #f2ebeb;
-    padding: 10px;
-    margin: 10px 0px;
-    border-radius: 5px;
-    box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
-} 
-
-@media (max-width: 500px) {
-    nav {
-        display: flex;
-        flex-direction: row;
-    }
-    .container {
-        flex-direction: column;
-    }
+    background-color: rgba(255, 255, 255, 0.08);
+    padding: 20px;
+    margin: 10px 0;
+    border-radius: 12px;
+    font-size: 24px;
+    font-weight: 400;
 }

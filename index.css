@@ -25,16 +25,43 @@ main {
 }
 
 h1 {
-    font-size: 28px;
+    font-size: 24px;
     font-weight: 500;
-    margin-bottom: 20px;
+    color: #93c5fd;
+    margin-bottom: 25px;
 }
 
-h2 {
-    background-color: rgba(255, 255, 255, 0.08);
-    padding: 20px;
+.weather-card {
+    border-top: 1px solid #405570;
+    border-bottom: 1px solid #405570;
+    padding: 25px 0;
+}
+
+#city-display {
+    font-size: 22px;
+    font-weight: 500;
     margin: 10px 0;
-    border-radius: 12px;
-    font-size: 24px;
-    font-weight: 400;
+}
+
+#weather-icon {
+    font-size: 85px;
+    margin: 20px 0;
+}
+
+#temp-display {
+    font-size: 64px;
+    font-weight: 500;
+    margin: 10px 0;
+}
+
+#condition-display {
+    font-size: 20px;
+    color: #bdcde2;
+    margin: 10px 0;
+}
+
+footer {
+    font-size: 12px;
+    color: #93a9c5;
+    margin-top: 25px;
 }
